@@ -4,7 +4,7 @@ A responsive web project built to explore and demonstrate the core concepts of *
 
 ## Live Demo
 
-**[View Live Website](https://YOUR-USERNAME.github.io/flexbox-playground/)**
+https://muskanrawlani.github.io/flexbox-playground/
 
 ## Overview
 
